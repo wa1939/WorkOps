@@ -125,7 +125,7 @@
     "next": {
       "postcss": "^8.5.23"
     },
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.2.1",
     "mammoth": {
       "argparse": "2.0.1"
     }
